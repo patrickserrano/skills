@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/marketplace/marketplace.schema.json",
+  "name": "ios-swift-skills",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Patrick Serrano"
+  },
+  "metadata": {
+    "description": "A collection of Claude Code skills for iOS, Swift, SwiftUI development, and release workflows"
+  },
+  "plugins": [
+    {
+      "name": "ios-swift-skills",
+      "description": "iOS, Swift, and SwiftUI skills: debugging, performance, Liquid Glass, App Store release workflows, and more.",
+      "repository": "https://github.com/patrickserrano/skills",
+      "version": "1.0.0",
+      "author": {
+        "name": "Patrick Serrano"
+      },
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["ios", "swift", "swiftui", "xcode", "apple", "performance", "release"],
+      "source": "./skills"
+    }
+  ]
+}
